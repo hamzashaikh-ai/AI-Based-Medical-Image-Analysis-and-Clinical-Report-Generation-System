@@ -1,0 +1,19 @@
+check,count
+image rows in projections,7466
+unique studies in projections,3851
+reports in reports csv,3851
+unique studies in reports,3851
+duplicate report uids,0
+duplicate image filenames,0
+studies with images but no report,0
+reports with no images,0
+csv images missing on disk,0
+disk images not in csv,4
+studies with no frontal image,162
+studies with >1 frontal image,122
+rows with empty findings,997
+rows with empty impression,52
+rows with both empty,40
+rows where MeSH == normal,2695
+patient_proxy missing,0
+patient_proxy with >1 study,813

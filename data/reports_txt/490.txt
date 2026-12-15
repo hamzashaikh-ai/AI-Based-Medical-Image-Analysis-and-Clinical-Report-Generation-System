@@ -1,0 +1,2 @@
+FINDINGS: Patient is slightly rotated. Normal heart size. There is no pulmonary edema. There is no focal consolidation. There are no XXXX of a pleural effusion. There is no evidence of pneumothorax.
+IMPRESSION: There is no evidence of acute cardiopulmonary disease. .

@@ -1,0 +1,9 @@
+finding,studies,pct_of_frontal,enough_examples
+Cardiomegaly,319,8.6,True
+Atelectasis,295,8.0,True
+Effusion,138,3.7,True
+Opacity/Airspace,475,12.9,True
+Nodule,102,2.8,True
+Pneumothorax,22,0.6,False
+Support devices,191,5.2,True
+Normal,1343,36.4,True

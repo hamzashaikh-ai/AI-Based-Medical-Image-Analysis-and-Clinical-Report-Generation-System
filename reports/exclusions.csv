@@ -1,0 +1,5 @@
+reason,count
+images on disk without CSV metadata,4
+lateral-only studies,162
+extra frontal images (kept first per study),129
+frontal studies with no report text,23

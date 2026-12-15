@@ -1,0 +1,7 @@
+check,count
+studies with MeSH missing,0
+studies with Problems missing,0
+studies tagged 'No Indexing',92
+studies with Problems == 'normal',1379
+studies where MeSH and Problems disagree on normal,0
+distinct Problems tags,121
