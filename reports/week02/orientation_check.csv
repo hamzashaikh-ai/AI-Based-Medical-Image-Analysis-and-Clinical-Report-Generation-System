@@ -1,0 +1,7 @@
+sample,n_variants,min_ncc_ref,min_margin,passed
+normal,11,0.9998,0.4129,True
+cardiomegaly,11,0.9998,0.0504,True
+effusion,11,0.9998,0.0952,True
+opacity_airspace,11,0.9999,0.0421,True
+nodule,11,0.9998,0.1627,True
+atelectasis,11,0.9999,0.0839,True

@@ -1,0 +1,32 @@
+{
+  "version": "v1",
+  "image_size": 512,
+  "pad_value": 0.0,
+  "percentile_clip": null,
+  "clahe_clip_limit": null,
+  "clahe_tile": 8,
+  "to_rgb": true,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "aug_gamma": [
+    0.95,
+    1.05
+  ],
+  "aug_contrast": 0.0,
+  "aug_brightness": 0.0,
+  "seed": 42,
+  "fingerprint": "b75b8ebc569c",
+  "environment": {
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "opencv": "5.1.0"
+  }
+}

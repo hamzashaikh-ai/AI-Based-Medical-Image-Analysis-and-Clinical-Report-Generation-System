@@ -1,0 +1,8 @@
+variant,ncc_vs_A,mean_abs_diff,delta_saturated_pp,conservative
+A none,1.0,0.0,0.0,True
+B percentile,1.0,0.0275,8.0395,False
+C CLAHE 2.0,0.9344,0.0674,0.0645,True
+D CLAHE 4.0 (ref.),0.8431,0.1075,0.0706,False
+E aug low,0.9998,0.0122,0.0005,True
+F aug high,0.9998,0.0118,0.0217,True
+G old aug high (ref.),0.999,0.0311,8.3794,False
