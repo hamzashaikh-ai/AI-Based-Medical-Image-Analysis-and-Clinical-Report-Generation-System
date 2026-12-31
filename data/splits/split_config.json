@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "fractions": {
+    "train": 0.7,
+    "val": 0.1,
+    "test": 0.2
+  },
+  "group_column": "patient_proxy (proxy built from the image filename)",
+  "stratified_on": "rarest finding per study, else other_abnormal, else normal",
+  "n_folds": 10,
+  "studies_before": 3689,
+  "studies_removed_no_report_text": 23,
+  "studies_in_splits": 3666,
+  "per_split": {
+    "train": {
+      "studies": 2565,
+      "patients": 1626
+    },
+    "val": {
+      "studies": 366,
+      "patients": 231
+    },
+    "test": {
+      "studies": 735,
+      "patients": 469
+    }
+  },
+  "text_cleaning": "NFC, curly quotes and dashes to ASCII, control characters removed, whitespace collapsed, spacing around punctuation fixed, anonymised words written as XXXX, leading section heading removed; no lower-casing, stopword removal, stemming or punctuation stripping"
+}

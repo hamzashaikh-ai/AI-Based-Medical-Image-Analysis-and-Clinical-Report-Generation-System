@@ -1,0 +1,4 @@
+split,studies,pct_of_studies,patients,cardiomegaly %,atelectasis %,effusion %,opacity_airspace %,nodule %,pneumothorax %,support_devices %,normal %,has_findings %,has_impression %
+train,2565,70.0,1626,8.6,8.0,3.8,13.0,2.8,0.6,4.9,36.0,87.4,99.8
+val,366,10.0,231,8.5,7.9,3.8,14.2,2.7,0.5,5.7,36.1,89.3,100.0
+test,735,20.0,469,9.3,8.4,3.7,12.2,2.7,0.7,6.0,35.9,85.6,99.9

@@ -1,0 +1,10 @@
+id,split_a,split_b,shared
+patient_proxy,train,val,0
+patient_proxy,train,test,0
+patient_proxy,val,test,0
+study_id,train,val,0
+study_id,train,test,0
+study_id,val,test,0
+image_id,train,val,0
+image_id,train,test,0
+image_id,val,test,0

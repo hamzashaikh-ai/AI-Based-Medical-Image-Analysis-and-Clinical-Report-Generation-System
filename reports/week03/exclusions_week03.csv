@@ -1,0 +1,24 @@
+study_id,patient_proxy,image_path,report_path,reason
+1137,0093,data/raw/images/images_normalized/1137_IM-0093-12012.dcm.png,data/reports_txt/1137.txt,no findings and no impression text
+1142,0096,data/raw/images/images_normalized/1142_IM-0096-1001.dcm.png,data/reports_txt/1142.txt,no findings and no impression text
+1147,0099,data/raw/images/images_normalized/1147_IM-0099-4004.dcm.png,data/reports_txt/1147.txt,no findings and no impression text
+1293,0192,data/raw/images/images_normalized/1293_IM-0192-4004.dcm.png,data/reports_txt/1293.txt,no findings and no impression text
+1297,0195,data/raw/images/images_normalized/1297_IM-0195-4004.dcm.png,data/reports_txt/1297.txt,no findings and no impression text
+1536,0347,data/raw/images/images_normalized/1536_IM-0347-0001-0001.dcm.png,data/reports_txt/1536.txt,no findings and no impression text
+1566,0369,data/raw/images/images_normalized/1566_IM-0369-1001.dcm.png,data/reports_txt/1566.txt,no findings and no impression text
+1615,0398,data/raw/images/images_normalized/1615_IM-0398-4004.dcm.png,data/reports_txt/1615.txt,no findings and no impression text
+1690,0452,data/raw/images/images_normalized/1690_IM-0452-1001-0001.dcm.png,data/reports_txt/1690.txt,no findings and no impression text
+16,0389,data/raw/images/images_normalized/16_IM-0389-1001.dcm.png,data/reports_txt/16.txt,no findings and no impression text
+1761,0497,data/raw/images/images_normalized/1761_IM-0497-1001.dcm.png,data/reports_txt/1761.txt,no findings and no impression text
+1778,0509,data/raw/images/images_normalized/1778_IM-0509-1001.dcm.png,data/reports_txt/1778.txt,no findings and no impression text
+2115,0744,data/raw/images/images_normalized/2115_IM-0744-1001.dcm.png,data/reports_txt/2115.txt,no findings and no impression text
+2601,1092,data/raw/images/images_normalized/2601_IM-1092-4001.dcm.png,data/reports_txt/2601.txt,no findings and no impression text
+2697,1167,data/raw/images/images_normalized/2697_IM-1167-1001.dcm.png,data/reports_txt/2697.txt,no findings and no impression text
+2765,1210,data/raw/images/images_normalized/2765_IM-1210-1001.dcm.png,data/reports_txt/2765.txt,no findings and no impression text
+2881,1285,data/raw/images/images_normalized/2881_IM-1285-4004.dcm.png,data/reports_txt/2881.txt,no findings and no impression text
+3367,1619,data/raw/images/images_normalized/3367_IM-1619-3001.dcm.png,data/reports_txt/3367.txt,no findings and no impression text
+3434,1662,data/raw/images/images_normalized/3434_IM-1662-1001.dcm.png,data/reports_txt/3434.txt,no findings and no impression text
+3782,1898,data/raw/images/images_normalized/3782_IM-1898-1001.dcm.png,data/reports_txt/3782.txt,no findings and no impression text
+3973,2033,data/raw/images/images_normalized/3973_IM-2033-1001.dcm.png,data/reports_txt/3973.txt,no findings and no impression text
+614,2200,data/raw/images/images_normalized/614_IM-2200-4001.dcm.png,data/reports_txt/614.txt,no findings and no impression text
+894,2404,data/raw/images/images_normalized/894_IM-2404-0001-0001.dcm.png,data/reports_txt/894.txt,no findings and no impression text
